@@ -1,0 +1,79 @@
+.message-bubble {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 10px;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-bubble.current-user {
+  justify-content: flex-end;
+}
+
+.message-bubble.other-user {
+  justify-content: flex-start;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.message-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.username {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.timestamp {
+  font-size: 12px;
+  color: #999;
+}
+
+.message-text {
+  background: #e8e8e8;
+  padding: 12px 16px;
+  border-radius: 12px;
+  word-wrap: break-word;
+  max-width: 400px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.current-user .message-text {
+  background: #667eea;
+  color: white;
+}
+
+.current-user .message-header {
+  flex-direction: row-reverse;
+}
+
+.current-user .user-info {
+  text-align: right;
+}
